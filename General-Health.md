@@ -1,4 +1,4 @@
-<!-- Copy and paste the converted output. -->
+<!-- Output copied to clipboard! -->
 
 
 **General Health **
@@ -17,20 +17,20 @@ When the heart beats fast for no reason, it may not be serious, and it will go a
 
 
 
-1. Anemia
-2. Damage to heart tissues from heart disease
-3. Abnormal heart waves from birth
-4. Disease of the heart
-5. Exercise
-6. Smoking
-7. Sudden stress, such as fright
-8. Fever
-9. High or low blood pressure
-10. Drinking too much alcohol
-11. The side effect of some medicines
-12. Drinking too many soft drinks, energy drink, tea, coffee, energy shots, and some fruit or fruit-flavored and water drinks. Also, taking too much ice-cream, Kolanut, and chocolate. 
-13. Drugs abuse
-14. Overactive thyroid 
+*   Anemia
+*   Damage to heart tissues from heart disease
+*   Abnormal heart waves from birth
+*   Disease of the heart
+*   Exercise
+*   Smoking
+*   Sudden stress, such as fright
+*   Fever
+*   High or low blood pressure
+*   Drinking too much alcohol
+*   The side effect of some medicines
+*   Drinking too many soft drinks, energy drink, tea, coffee, energy shots, and some fruit or fruit-flavored and water drinks. Also, taking too much ice-cream, Kolanut, and chocolate. 
+*   Drugs abuse
+*   Overactive thyroid 
 3. **What Causes Fear?**
 
 Fear occurs when a person feels threatened. Fear is a natural emotion that helps our bodies to respond to danger by responding with a fight or running away from it.  So, fear is important to keep us safe.
@@ -63,11 +63,11 @@ You can treat chest cold by doing the following;
 
 
 
-1. **Gargle with salt water- **Steps- mix one tablespoon of salt into warm water. Mix it well inside a glass and let salt get appropriately dissolved. Gargle with this mixture at least 2 or 3 times a day.
-2. **Breathe in the steam-** Steps- Put boiling water inside a bowl and mix few drops of peppermint oil or eucalyptus essential oil into it. Put a towel over your head and bring your face close to the warm water, Inhale this steam for few minutes and it will clear your nose. Take warm water for bathing. Note: pregnant women, young children and people who have severe heart disease or high blood pressure should not use this method.
-3. **Use Apple Cider Vinegar-** Apple cider vinegar is very useful in improving the body's ability to fight disease. Steps- Mix two teaspoons of unfiltered, natural raw Apple Cider Vinegar with warm water. Add one teaspoon of raw honey. Drink this mixture least two or three times a day, for at least one week.
-4. **Use Ginger-** Steps- Take one tablespoon of chopped raw ginger and mix it inside a hot water in a cup and cover the cup. Let the ginger stay inside for 5 minutes. Next, add a small amount of honey to the mixture. Drink at least 3 cups of this mixture per day. Or, grind dry ginger, cloves, and black pepper together and consume this mixture in three different doses per day with milk or honey.
-5. **Use Tumeric-** Steps- Take some turmeric powder and get it mixed inside warm water in a cup. Gargle with this mixture for at least 2 or 3 times a day. You can also mix turmeric powder into milk and then boil it. Then add two teaspoons of honey and a small amount of black pepper. Drink this hot mixture at least 3 times a day. A combination of apple cider vinegar and turmeric powder also works very well. 
+*   **Gargle with salt water- **Steps- mix one tablespoon of salt into warm water. Mix it well inside a glass and let salt get appropriately dissolved. Gargle with this mixture at least 2 or 3 times a day.
+*   **Breathe in the steam-** Steps- Put boiling water inside a bowl and mix few drops of peppermint oil or eucalyptus essential oil into it. Put a towel over your head and bring your face close to the warm water, Inhale this steam for few minutes and it will clear your nose. Take warm water for bathing. Note: pregnant women, young children and people who have severe heart disease or high blood pressure should not use this method.
+*   **Use Apple Cider Vinegar-** Apple cider vinegar is very useful in improving the body's ability to fight disease. Steps- Mix two teaspoons of unfiltered, natural raw Apple Cider Vinegar with warm water. Add one teaspoon of raw honey. Drink this mixture least two or three times a day, for at least one week.
+*   **Use Ginger-** Steps- Take one tablespoon of chopped raw ginger and mix it inside a hot water in a cup and cover the cup. Let the ginger stay inside for 5 minutes. Next, add a small amount of honey to the mixture. Drink at least 3 cups of this mixture per day. Or, grind dry ginger, cloves, and black pepper together and consume this mixture in three different doses per day with milk or honey.
+*   **Use Tumeric-** Steps- Take some turmeric powder and get it mixed inside warm water in a cup. Gargle with this mixture for at least 2 or 3 times a day. You can also mix turmeric powder into milk and then boil it. Then add two teaspoons of honey and a small amount of black pepper. Drink this hot mixture at least 3 times a day. A combination of apple cider vinegar and turmeric powder also works very well. 
 8. **What Causes Sudden Convulsion?**
 
 Convulsions are usually caused by some sort of electrical activity disturbance in the brain. Many times, the cause of convulsion is not known. Chemicals in the blood can cause convulsions, head injury as well as infections like meningitis. A common cause of convulsions is a fever.  Another cause is a stroke, lack of oxygen to the brain, birth defects, and brain tumors. Convulsions can also be caused by diabetes when blood sugar is too low or when the blood sugar is too high. The deficiency of vitamin B6 can also cause convulsions.
@@ -82,15 +82,15 @@ Inadequate sleep may be because of one or more of the following:
 
 
 
-1. Difficulty falling asleep
-2. Tiredness
-3. Waking up frequently during the night
-4. Low energy
-5. Having a problem in returning to sleep
-6. Difficulty in concentrating
-7. Unrefreshing sleep
-8. Low performance at school or work
-9. Mood disturbances
+*   Difficulty falling asleep
+*   Tiredness
+*   Waking up frequently during the night
+*   Low energy
+*   Having a problem in returning to sleep
+*   Difficulty in concentrating
+*   Unrefreshing sleep
+*   Low performance at school or work
+*   Mood disturbances
 10. **HELLP Syndrome **
 
 HELLP is the short form of 3 dangerous problems with blood level, liver problem. This illness is severe and can threaten the life of a person. HELLP can be a result of serious preeclampsia. The symptoms of HELLP are nausea, vomiting, headache, and upper stomach pain. HELLP syndrome can cause severe damage to the organs systems so, emergency medical care is to reduce the blood pressure of the mother to protect her and the baby's health. In some cases, premature delivery is needed.
@@ -103,16 +103,16 @@ Ear pain can be caused by an ear infection, injury or inflammation. The ear infe
 
 
 
-1. Change in air pressure, such as when flying on a plane
-2. Ear wax buildup
-3. Shampoo or water inside the ear
-4. A foreign object in the ear
-5. A sore throat
-6. Use of cotton swabs in the ear
-7. Tooth problems
-8. Braces in the teeth
-9. Perforated eardrum
-10. Arthritis affecting the jaw
+*   Change in air pressure, such as when flying on a plane
+*   Ear wax buildup
+*   Shampoo or water inside the ear
+*   A foreign object in the ear
+*   A sore throat
+*   Use of cotton swabs in the ear
+*   Tooth problems
+*   Braces in the teeth
+*   Perforated eardrum
+*   Arthritis affecting the jaw
 12. **What Is Constipation?**
 
 Constipation is when it is hard to pass feces or you don't pass feces as often as you should. Constipation is a common problem that is not usually serious. 
@@ -131,21 +131,21 @@ Constipation can occur when you;
 
 
 
-1. Change the food that you eat or your physical activities
-2. Do not take enough water 
-3. Do not take enough fiber in your food
-4. Eat a lot of dairy products
-5. Are not active
-6. Stop the urge to poop
-7. Stress
-8. Overuse drugs that make you purge
-9. Use some medications such as anti-depression drugs and iron pills
-10. Use Antacid medicines that contain aluminum and calcium 
-11. Have a problem with eating 
-12. Have stomach that easily upset
-13. Pregnant 
-14. Problem with the nerves muscles in your digestion system
-15. Colon cancer
+*   Change the food that you eat or your physical activities
+*   Do not take enough water 
+*   Do not take enough fiber in your food
+*   Eat a lot of dairy products
+*   Are not active
+*   Stop the urge to poop
+*   Stress
+*   Overuse drugs that make you purge
+*   Use some medications such as anti-depression drugs and iron pills
+*   Use Antacid medicines that contain aluminum and calcium 
+*   Have a problem with eating 
+*   Have stomach that easily upset
+*   Pregnant 
+*   Problem with the nerves muscles in your digestion system
+*   Colon cancer
 14. **Acne**
 
 Acne is a skin disease that happens when the sweat pores are blocked with dead skin cells  and oil from the skin. It is common on the face, upper back, shoulders, forehead and chest, upper back. Acnes have blackheads or whiteheads, pimples and usually appears on the face. Acne is most common among teenagers, but it affects people of different ages.
@@ -155,22 +155,13 @@ It is difficult for Acne to clear because it heals slowly and as one is going aw
 
 
 15. **Symptoms Of Acne**
-
-Acne signs depending on how severe the condition is:
-
-Whiteheads (closed, blocked pores)
-
-Blackheads (open blocked pore)
-
-Small red, painful bumps
-
-Pimples which are papules with pus at their tips
-
-Big, solid, painful lumps under the surface of the skin 
-
-Painful, lumps filled with pus under the surface of the skin 
-
-
+*   Acne signs depending on how severe the condition is:
+*   Whiteheads (closed, blocked pores)
+*   Blackheads (open blocked pore)
+*   Small red, painful bumps
+*   Pimples which are papules with pus at their tips
+*   Big, solid, painful lumps under the surface of the skin 
+*   Painful, lumps filled with pus under the surface of the skin  \
 
 16. **Causes Of Acne**
 
@@ -178,10 +169,10 @@ The factors that cause acne are:
 
 
 
-1. Excessive oil production
-2. Bacteria
-3. Sweat pores blocked by oil and dead skin cells
-4. An excess reaction of a type of hormone 
+*   Excessive oil production
+*   Bacteria
+*   Sweat pores blocked by oil and dead skin cells
+*   An excess reaction of a type of hormone 
 17. **What Is Pneumonia? **
 
 Pneumonia is a lung infection that makes a person feel very sick.  The signs of Pneumonia are; a cough, fever, and finding it difficult to breathe. Most Pneumonia can be treated at home. It often heals in 2 to 3 weeks. Elderly person babies, a person with other diseases can become very ill. They may need to be in the hospital.
@@ -204,15 +195,15 @@ Symptoms of Pneumonia comes quickly. They include:
 
 
 
-1. A cough with mucus. The mucus may be green or with blood.
-2. Feeling very tired or very weak.
-3. Fever.
-4. Fast breathing and feeling short of breath.
-5. Shaking and "teeth–chattering" cold.
-6. Fast heartbeat
-7. Nausea and vomiting
-8. Chest pain that feels worse when a person coughs or breathe in.
-9. Diarrhea.
+*   A cough with mucus. The mucus may be green or with blood.
+*   Feeling very tired or very weak.
+*   Fever.
+*   Fast breathing and feeling short of breath.
+*   Shaking and "teeth–chattering" cold.
+*   Fast heartbeat
+*   Nausea and vomiting
+*   Chest pain that feels worse when a person coughs or breathe in.
+*   Diarrhea.
 20. **Treatment For Pneumonia**
 
 Your health provider will give medicine depending on the cause of pneumonia. Make sure that you use all the drugs according to the way you were told to use it. Do not stop taking the drug until you finish it even if you feel better
@@ -231,34 +222,28 @@ The best way to prevent pneumonia in child and adult is by immunization. The reg
 
 
 
-22. **How To Wash Hands Properly**
+22. **How To Wash Hands Properly \
+**Proper hand washing is an effective method of making hands, nails clean and free of germs. Proper hand washing is also the gateway to good health.
 
-Proper hand washing is an effective method of making hands, nails clean and free of germs. Proper hand washing is also the gateway to good health.
+    Materials for washing hands properly: 
 
-Materials for washing hands properly: 
-
-
-
-1. Clean running water
-2. Soap
-3. Clean towel/clothe/ tissue paper
+*   Clean running water
+*   Soap
+*   Clean towel/clothe/ tissue paper \
 
 23. **Steps To Wash Hands Properly:**
+    *   Wet your hands with water
+    *   Apply soap and water to the hands until foam comes out
+    *   Wash your hand's palm to palm
+    *   Wash between fingers
+    *   Wash the back of fingers
+    *   Wash the back of your hands
+    *   Wash the base of your thumbs
+    *   Wash your fingernails
+    *   Wash the two wrists
+    *   Rinse and air dry or use a clean towel/ clothing to dry hands
 
-
-
-    1. Wet your hands with water
-    2. Apply soap and water to the hands until foam comes out
-    3. Wash your hand's palm to palm
-    4. Wash between fingers
-    5. Wash the back of fingers
-    6. Wash the back of your hands
-    7. Wash the base of your thumbs
-    8. Wash your fingernails
-    9. Wash the two wrists
-    10. Rinse and air dry or use a clean towel/ clothing to dry hands
-
-24. **Importance of proper hand washing:**
+    24. **Importance of proper hand washing:**
 
 It improves your health and wellbeing. It helps in making the hands free from germs. It prevents you from putting things that you do not want into your body. It reduces the risks of getting diseases such as Ebola, and cholera. It saves lives and prevents sickness.
 
