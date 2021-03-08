@@ -97,7 +97,7 @@ HELLP is the short form of 3 dangerous problems with blood level, liver problem.
 
 
 
-11. **What Causes  Ear Pain?**
+11. **What Causes Ear Pain?**
 
 Ear pain can be caused by an ear infection, injury or inflammation. The ear infection is the most common cause of ear pain. Another cause of ear pain are; 
 
@@ -155,14 +155,17 @@ It is difficult for Acne to clear because it heals slowly and as one is going aw
 
 
 15. **Symptoms Of Acne**
-*   Acne signs depending on how severe the condition is:
+
+Acne signs depending on how severe the condition is:
+
+
+
 *   Whiteheads (closed, blocked pores)
 *   Blackheads (open blocked pore)
 *   Small red, painful bumps
 *   Pimples which are papules with pus at their tips
 *   Big, solid, painful lumps under the surface of the skin 
-*   Painful, lumps filled with pus under the surface of the skin  \
-
+*   Painful, lumps filled with pus under the surface of the skin 
 16. **Causes Of Acne**
 
 The factors that cause acne are:
@@ -191,7 +194,7 @@ Pneumonia starts when a person breathes the germs into the lung. Pneumonia is co
 
 19. **What Is The Symptoms Pneumonia?**
 
-Symptoms of Pneumonia comes quickly. They include:
+Symptoms of Pneumonia come quickly. They include:
 
 
 
@@ -222,16 +225,22 @@ The best way to prevent pneumonia in child and adult is by immunization. The reg
 
 
 
-22. **How To Wash Hands Properly \
-**Proper hand washing is an effective method of making hands, nails clean and free of germs. Proper hand washing is also the gateway to good health.
+22. **How To Wash Hands Properly**
 
-    Materials for washing hands properly: 
+Proper hand washing is an effective method of making hands, nails clean and free of germs. Proper hand washing is also the gateway to good health.
+
+Materials for washing hands properly: 
+
+
 
 *   Clean running water
 *   Soap
-*   Clean towel/clothe/ tissue paper \
+*   Clean towel/clothe/ tissue paper
 
-23. **Steps To Wash Hands Properly:**
+ **Steps To Wash Hands Properly:**
+
+
+
     *   Wet your hands with water
     *   Apply soap and water to the hands until foam comes out
     *   Wash your hand's palm to palm
@@ -242,136 +251,119 @@ The best way to prevent pneumonia in child and adult is by immunization. The reg
     *   Wash your fingernails
     *   Wash the two wrists
     *   Rinse and air dry or use a clean towel/ clothing to dry hands
-
-    24. **Importance of proper hand washing:**
+23. **Importance of proper hand washing:**
 
 It improves your health and wellbeing. It helps in making the hands free from germs. It prevents you from putting things that you do not want into your body. It reduces the risks of getting diseases such as Ebola, and cholera. It saves lives and prevents sickness.
 
-25. **When To Wash Hands:**
 
 
-
-1. After sport or playing outside
-2. After work
-3. After sneezing/coughing
-4. After excretion/ using the toilet
-5. After playing with pets
-6. Before and after cooking
-7. Before and after eating
-8. Before touching or feeding your kids
+24. **When To Wash Hands:**
+*   After sport or playing outside
+*   After work
+*   After sneezing/coughing
+*   After excretion/ using the toilet
+*   After playing with pets
+*   Before and after cooking
+*   Before and after eating
+*   Before touching or feeding your kids
 
 Caution:
 
-- Do not share a towel with anybody and always use a clean cloth to wipe your hands after washing.
 
-- When using tap remember to use tissue paper to close or lock the tap, so as not get the germs back to your hands
 
-- Always wash the basin and make the surrounding tidy always
-
-- Cut your nails so that your hands remove germs easily.
-
-- If there is no tap water, get someone to pour the water or make a hole or tap on the water container.
-
-- Don't wash hands with water that have been used for washing hands by others.
-
-26. **Personal Hygiene**
+*   Do not share a towel with anybody and always use a clean cloth to wipe your hands after washing.
+*   When using tap remember to use tissue paper to close or lock the tap, so as not get the germs back to your hands
+*   Always wash the basin and make the surrounding tidy always
+*   Cut your nails so that your hands remove germs easily.
+*   If there is no tap water, get someone to pour the water or make a hole or tap on the water container.
+*   Don't wash hands with water that have been used for washing hands by others.
+25. **Personal Hygiene**
 
 Personal hygiene is a way of maintaining cleanliness and grooming of the external body.  It is very important to a person's health, so parents should teach their children to have the habit of basic personal hygiene. Parents should do this by their example.
 
-27. **Basic Personal Hygiene:**
 
 
-
-1. Bath regularly
-2. Always wash your hands with soap and water after using the toilet, before eating and before cooking (Check when to wash your hands). 
-3. Do not walk about without shoes and not allow children to do so.
-4. Brush your teeth twice daily, in the morning and at night.
-5. Do not let goats or other animals come into the house or places where children play
-6. Do not allow dogs to lick children or climb up on beds
-7. Clean the house often
-8. Wash and hang/spread clothes, sheets and blankets in the sun regularly
-
-28. **Reasons Why You Have Good Personal Hygiene:**
-
-
-
-1. It reduces the risks of having infectious diseases
-2. It reduces the number of times that you get sick.
-3. It reduces the amount of money spent on health care 
-4. It increases self-esteem because a clean person feels much better about himself. 
-5. it improves acceptance of a person in the society
-6. it will help parents to be a role model for their children
-
-29. **What Is Tuberculosis?**
+26. **Basic Personal Hygiene:**
+*   Bath regularly
+*   Always wash your hands with soap and water after using the toilet, before eating and before cooking (Check when to wash your hands). 
+*   Do not walk about without shoes and not allow children to do so.
+*   Brush your teeth twice daily, in the morning and at night.
+*   Do not let goats or other animals come into the house or places where children play
+*   Do not allow dogs to lick children or climb up on beds
+*   Clean the house often
+*   Wash and hang/spread clothes, sheets and blankets in the sun regularly
+27. **Reasons Why You Have Good Personal Hygiene:**
+*   It reduces the risks of having infectious diseases
+*   It reduces the number of times that you get sick.
+*   It reduces the amount of money spent on health care 
+*   It increases self-esteem because a clean person feels much better about himself. 
+*   it improves acceptance of a person in the society
+*   it will help parents to be a role model for their children
+28. **What Is Tuberculosis?**
 
 Tuberculosis is caused by a germ that spreads from person to person through the air. Tuberculosis can spread when someone with the untreated, active form of tuberculosis coughs, speaks, sneezes, spits, laughs or sings.
 
-**30. Signs And Symptoms Of Tuberculosis Include:**
 
 
-
-1. Coughing that is up to 2 or more weeks
-2. Tiredness
-3. Coughing up blood
-4. Night sweat
-5. Chest pain
-6. Loss of appetite
-7. Unintentional weight loss
-8. Fever
-9. Cold
-
-**31. What Causes Dizziness?**
+29. **Signs And Symptoms Of Tuberculosis Include:**
+*   Coughing that is up to 2 or more weeks
+*   Tiredness
+*   Coughing up blood
+*   Night sweat
+*   Chest pain
+*   Loss of appetite
+*   Unintentional weight loss
+*   Fever
+*   Cold
+30. **What Causes Dizziness?**
 
 Dizziness can be caused by many things such as disturbance in the inner ear disturbance, infection, and injury in the ear, poor health. Other causes of dizziness include anxiety problem, low iron level in the blood, low blood sugar, hot weather, and not taking enough water.
 
-**32. Irregular Menstruation**
+
+
+31. **Irregular Menstruation**
 
 It is common for menstruation to be irregular sometimes especially during early maturity and menopause. Painful menstruation is something you should report to your doctor. 
 
-33. **Causes Of Irregular Menstruation**
 
 
-
-1. **Thyroid disorder**- the thyroid controls the hormones that control the breakdown of things in the body. When there is a problem with the thyroid, it can lead to irregular menstruation. There are two types of thyroid disorders: an underactive and an overactive thyroid. The symptoms of underactive thyroid are weight gain, tiredness, sensitivity to cold and depression. The symptoms of an overactive thyroid are weight loss, anxiety, swelling in the throat area. The doctor should diagnose this condition, and he will prescribe treatment. 
-2. **Polycystic ovary syndrome-** This is when cysts grow in the ovaries. This prevents the release of eggs from ovary so the woman will miss her periods or have light irregular menstruations. Sometimes these women grow hair on their faces. 
-3. **Cancer-** Cancer can cause irregular menstruation. Irregular menstruation is a sign of cervical cancer. If you have irregular menses, go and do a test for cervical cancer. 
-4. Extreme weight loss or gain- when a woman loses or gains weight quickly it can cause irregular menstruation. See your health provider and discuss if your current weight is healthy for you. Make sure that you are getting enough nutrients while watching your weight.
-5. Stress- is common for women to have irregular menstruation when they have stress. This is because a high level of stress leads to an imbalance in hormones in the body. 
-
-34. **Benefits Of Child Spacing **
-
-
-
-1. It ensures access to child spacing methods for women and couples. It improves the health and wellbeing of women and the development of communities.
-2. It prevents health risk from pregnancy in women- when a woman can choose if and when she wants to get pregnant it can have an impact on her health. Child spacing prevents pregnancy that is not wanted. It helps women to determine the size of the family that they want. 
-3. It reduces the need for unsafe abortion because it reduces unwanted pregnancy. 
-4. It reduces the death of babies because when babies are born close to one another, they are at high risk of dying early. It also reduces the risk of the mother dying due to health problems from pregnancy. 
-5. It helps to prevent HIV/AIDS because women who have HIV may transfer the HIV to their baby. Also, when people use condoms, they prevent the transfer of HIV and other sexually transmitted infections. 
-6. It empowers people to make personal choices on their sexual and reproductive health. It also allows women to get more education and get employed because they are not caring for many children. Also, the family can get more resources to send their few children to school. 
-7. It reduces pregnancy among young people (adolescents). Young girls that get pregnant are at a high-risk of health problem from pregnancy. Their babies are often small and premature. Young girls who get pregnant often do not continue school. The effect of early pregnancy of young girls is long term on them their families and communities. 
-8. It reduces the rate of population growth in the community and country. When the population growth is not too fast then the negative effect on the economy and environment is reduced. 
-1. **Modern Methods of Preventing Pregnancy **
-1. Combined oral contraceptives (COCs) also called "the pill"- It contains two types of hormones. It works by preventing the release of eggs from the ovaries. It prevents pregnancy by 99% if you use it correctly every time. It also prevents some cancers such as ovarian cancer. 
-2. Progestogen-only pills (POPs) also called "the minipill"- It contains only one hormone. It works by making the mucus in the cervix thick to block sperm and egg from meeting. It also prevents the release of eggs. It prevents pregnancy by 99% if you use it correctly every time. You can use it while breastfeeding. Note that it must be taken at the same time each day. 
-3. Emergency pills – is a pill that is used to prevent pregnancy up to 5 days after you have sex without pregnancy prevention. It works by delaying the release of the egg into the womb. It can be used to prevent pregnancy from rape. Note that it does not disturb any pregnancy that is already in the womb. 
-4. Implants are Small, flexible rods or capsules that are placed under the skin of the upper arm. It contains a hormone. It works by making the mucus in the cervix thick to block sperm and egg from meeting. It prevents pregnancy by 99%. It can be inserted and removed by a healthcare worker. It can be used up to 3 to 5 years depending on the number of years of the implant. It can make you bleed, but it is not harmful.
-5. Intrauterine device (IUD) also known as Copper T or Coil- it has a shape like T. It is put into the womb. It works by releasing copper or depending on the type it may release a small amount of hormone every day that prevents pregnancy. The hormone makes the wall of the womb thick and blocks the sperm from meeting the egg. It prevents pregnancy by 99%. If it is Copper it can make the menstrual period to be longer or heavier. If it has hormone, it can stop menstruation and reduce painful menstruation. 
-6. Injectables- it can be every month or every 2 or 3 months depending on the type. It works if it is the monthly kind- by making the mucus of the vagina thick and it blocks the sperm from meeting the egg. Or if it is the 2- 3 months type it works by preventing the egg from coming into the womb.  It prevents pregnancy by 99%. It can cause the menstruation not to be regular.  
-7. Male condom- looks like rubber and it is used to cover the penis. It works by blocking the sperm from entering into the vagina. It prevents pregnancy up to 98%. It also prevents sexually transmitted diseases. Note that for a male condom to be effective, you have to wear it correctly every time you want to have sex.   
-8. Female condom- looks like rubber and it is put inside the vagina of a woman. It works by blocking the sperm from entering into the vagina. It prevents pregnancy up to 90%. It also prevents sexually transmitted diseases
-9. Male sterilization- it is the permanent blocking of the tube that carries sperm from the scrotum to the penis. It works by removing the sperm for the fluid that carries. It effective after 3 months of sperm release.  It prevents pregnancy by 99%. It does not  affect the sexual ability of the male. Note that since it permanent and it cannot be changed when a person does it.  He should be told everything about male sterilization before he decides voluntarily.   
-10. Female sterilization- it is the permanent blocking of the tube that carries egg into the womb. It works by blocking the egg from meeting the sperm. It prevents pregnancy by 99%. It does not work after the sexual ability of the female. Note that since it permanent and it cannot be changed is a person does it. She must be told everything about female sterilization before she decides voluntarily.  
-2. **Traditional Pregnancy Prevention Methods**
-1. **Exclusive Breastfeeding Method** – is a temporary natural pregnancy prevention method for women who just delivered babies and the monthly menstrual period has not started again. It works when a mother breastfeeds the baby that is less than 6 months old day and night without giving the baby any other food. It prevents the eggs to be released into the womb. It would prevent pregnancy up to 99% if it used correctly and continuously. Note it that does not work for every woman, and it tends to depend on your heredity of the trait.  
-2. **Calendar method**- it uses the calendar to calculate the days when the woman is fertile. It prevents pregnancy for up to 91%. The day that women starts to menstruate is Day 1. You will count to Day 12 after the menstruation and up to Day 16 after the menses. The Day 12 to Day 16 after menstruation is the days when the woman can get pregnant if she has sex without prevention. This means that the total number of days that the woman can get pregnant is 5 days each month. 
+32. **Causes Of Irregular Menstruation**
+*   **Thyroid disorder**- the thyroid controls the hormones that control the breakdown of things in the body. When there is a problem with the thyroid, it can lead to irregular menstruation. There are two types of thyroid disorders: an underactive and an overactive thyroid. The symptoms of underactive thyroid are weight gain, tiredness, sensitivity to cold and depression. The symptoms of an overactive thyroid are weight loss, anxiety, swelling in the throat area. The doctor should diagnose this condition, and he will prescribe treatment. 
+*   **Polycystic ovary syndrome-** This is when cysts grow in the ovaries. This prevents the release of eggs from ovary so the woman will miss her periods or have light irregular menstruations. Sometimes these women grow hair on their faces. 
+*   **Cancer-** Cancer can cause irregular menstruation. Irregular menstruation is a sign of cervical cancer. If you have irregular menses, go and do a test for cervical cancer. 
+*   Extreme weight loss or gain- when a woman loses or gains weight quickly it can cause irregular menstruation. See your health provider and discuss if your current weight is healthy for you. Make sure that you are getting enough nutrients while watching your weight.
+*   Stress- is common for women to have irregular menstruation when they have stress. This is because a high level of stress leads to an imbalance in hormones in the body. 
+33. **Benefits Of Child Spacing **
+*   It ensures access to child spacing methods for women and couples. It improves the health and wellbeing of women and the development of communities.
+*   It prevents health risk from pregnancy in women- when a woman can choose if and when she wants to get pregnant it can have an impact on her health. Child spacing prevents pregnancy that is not wanted. It helps women to determine the size of the family that they want. 
+*   It reduces the need for unsafe abortion because it reduces unwanted pregnancy. 
+*   It reduces the death of babies because when babies are born close to one another, they are at high risk of dying early. It also reduces the risk of the mother dying due to health problems from pregnancy. 
+*   It helps to prevent HIV/AIDS because women who have HIV may transfer the HIV to their baby. Also, when people use condoms, they prevent the transfer of HIV and other sexually transmitted infections. 
+*   It empowers people to make personal choices on their sexual and reproductive health. It also allows women to get more education and get employed because they are not caring for many children. Also, the family can get more resources to send their few children to school. 
+*   It reduces pregnancy among young people (adolescents). Young girls that get pregnant are at a high-risk of health problem from pregnancy. Their babies are often small and premature. Young girls who get pregnant often do not continue school. The effect of early pregnancy of young girls is long term on them their families and communities. 
+*   It reduces the rate of population growth in the community and country. When the population growth is not too fast then the negative effect on the economy and environment is reduced. 
+34. **Modern Methods of Preventing Pregnancy **
+*   Combined oral contraceptives (COCs) also called "the pill"- It contains two types of hormones. It works by preventing the release of eggs from the ovaries. It prevents pregnancy by 99% if you use it correctly every time. It also prevents some cancers such as ovarian cancer. 
+*   Progestogen-only pills (POPs) also called "the minipill"- It contains only one hormone. It works by making the mucus in the cervix thick to block sperm and egg from meeting. It also prevents the release of eggs. It prevents pregnancy by 99% if you use it correctly every time. You can use it while breastfeeding. Note that it must be taken at the same time each day. 
+*   Emergency pills – is a pill that is used to prevent pregnancy up to 5 days after you have sex without pregnancy prevention. It works by delaying the release of the egg into the womb. It can be used to prevent pregnancy from rape. Note that it does not disturb any pregnancy that is already in the womb. 
+*   Implants are Small, flexible rods or capsules that are placed under the skin of the upper arm. It contains a hormone. It works by making the mucus in the cervix thick to block sperm and egg from meeting. It prevents pregnancy by 99%. It can be inserted and removed by a healthcare worker. It can be used up to 3 to 5 years depending on the number of years of the implant. It can make you bleed, but it is not harmful.
+*   Intrauterine device (IUD) also known as Copper T or Coil- it has a shape like T. It is put into the womb. It works by releasing copper or depending on the type it may release a small amount of hormone every day that prevents pregnancy. The hormone makes the wall of the womb thick and blocks the sperm from meeting the egg. It prevents pregnancy by 99%. If it is Copper it can make the menstrual period to be longer or heavier. If it has hormone, it can stop menstruation and reduce painful menstruation. 
+*   Injectables- it can be every month or every 2 or 3 months depending on the type. It works if it is the monthly kind- by making the mucus of the vagina thick and it blocks the sperm from meeting the egg. Or if it is the 2- 3 months type it works by preventing the egg from coming into the womb.  It prevents pregnancy by 99%. It can cause the menstruation not to be regular.  
+*   Male condom- looks like rubber and it is used to cover the penis. It works by blocking the sperm from entering into the vagina. It prevents pregnancy up to 98%. It also prevents sexually transmitted diseases. Note that for a male condom to be effective, you have to wear it correctly every time you want to have sex.   
+*   Female condom- looks like rubber and it is put inside the vagina of a woman. It works by blocking the sperm from entering into the vagina. It prevents pregnancy up to 90%. It also prevents sexually transmitted diseases
+*   Male sterilization- it is the permanent blocking of the tube that carries sperm from the scrotum to the penis. It works by removing the sperm for the fluid that carries. It effective after 3 months of sperm release.  It prevents pregnancy by 99%. It does not  affect the sexual ability of the male. Note that since it permanent and it cannot be changed when a person does it.  He should be told everything about male sterilization before he decides voluntarily.   
+*   Female sterilization- it is the permanent blocking of the tube that carries egg into the womb. It works by blocking the egg from meeting the sperm. It prevents pregnancy by 99%. It does not work after the sexual ability of the female. Note that since it permanent and it cannot be changed is a person does it. She must be told everything about female sterilization before she decides voluntarily.  
+35. **Traditional Pregnancy Prevention Methods**
+*   **Exclusive Breastfeeding Method** – is a temporary natural pregnancy prevention method for women who just delivered babies and the monthly menstrual period has not started again. It works when a mother breastfeeds the baby that is less than 6 months old day and night without giving the baby any other food. It prevents the eggs to be released into the womb. It would prevent pregnancy up to 99% if it used correctly and continuously. Note it that does not work for every woman, and it tends to depend on your heredity of the trait.  
+*   **Calendar method**- it uses the calendar to calculate the days when the woman is fertile. It prevents pregnancy for up to 91%. The day that women starts to menstruate is Day 1. You will count to Day 12 after the menstruation and up to Day 16 after the menses. The Day 12 to Day 16 after menstruation is the days when the woman can get pregnant if she has sex without prevention. This means that the total number of days that the woman can get pregnant is 5 days each month. 
 
     The way you arrive at the 5 days is that a woman's egg will come into her womb the 14th after her menstruation starts. So, she can get pregnant that day. The egg will live for 2 days that means she can get pregnant 2 days after her egg comes into the womb. Then if you add that 2 days to the 14th day you will get the 16th day. However, a male sperm will live for 2 days in the womb before it dies. It means that if a woman has sex without prevention 2 days before her eggs come, then she can still get pregnant. So, you remove 2 days from the 14th day after menstruation you will get the 12th day. 
 
 
     Note that to calculate it, the date in the calendar is not what you are counting. It is the day. Hence for example, if your menstruation starts on Monday, July 23, 2018, you will count that Monday as Day 1, and you will count it until you get Day 12 which is Friday, August 3, 2018. Then you will continue to the 16th Day which is Tuesday, August 6, 2018. Therefore, from Friday, August 3 to Tuesday, August 6, 2018, you must prevent yourself from getting pregnant. Please note that the calculation is the same for every woman even if your menstrual cycle is 25 day or 32 days. But it does not work well for women with menstruation that is not regular. 
 
-3. **Removal Method**- the man removes his penis from the vagina and release the sperm outside away from the woman's vagina. It prevents fertilization up to 96%. Note that it is not easy for the man to always know when to remove the penis on time. It can make the man to release inside the vagina. 
-3. **Mouth Odor And Treatment**
+*   **Removal Method**- the man removes his penis from the vagina and release the sperm outside away from the woman's vagina. It prevents fertilization up to 96%. Note that it is not easy for the man to always know when to remove the penis on time. It can make the man to release inside the vagina. 
+36. **Mouth Odor And Treatment**
 
 The most common cause of mouth odor is poor oral hygiene. Mouth odor is also a sign of some diseases. Simple home remedies and change in lifestyle can solve this problem. If you have a mouth odor go to the doctor to know of the cause. 
 
@@ -379,31 +371,31 @@ There are different types of mouth odor depending on the cause. To know if you h
 
 
 
-4. **Treatment Of Mouth Odor**
+37. **Treatment Of Mouth Odor**
 
 The best method to treat mouth odor is good oral hygiene. Good oral hygiene includes
 
 
 
-1. Brushing to your teeth twice a day. 
-2. Remove residues from between the teeth.
-3. Change your toothbrush every three months.
-4. Use toothpaste that contains fluorine and antibacterial properties. 
-5. Go to the dentist for a check-up and cleaning twice in a year. These practices will help you to avoid tooth decay.  
-6. Brush the tongue: Bacteria, food, and dead cells usually build up on the tongue, especially in smokers or those that have a very dry mouth. Use a tongue scraper if necessary.
-7. Avoid dry mouth: Drink plenty of water. Avoid alcohol and tobacco because they dehydrate the mouth. Chewing gum or sucking a sweet, preferably sugar-free, can help increase the production of saliva. Or visit a doctor who may prescribe medication that stimulates the flow of saliva.
-8. Diet: Eat breakfast that includes rough foods can help clean the back of the tongue. Avoid onions, garlic, and spicy food. Sugary foods are also linked to bad breath. Reduce coffee and alcohol consumption.
-5. **Common Causes Of Mouth Odor**
-1. **Tobacco:** Tobacco products cause some types of mouth odor. Also, they increase the chances of gum disease which can also cause bad breath.
-2. **Food:** Food particles that remain stuck in the teeth can cause odors. Some foods such as onions and garlic can also cause bad breath. This is because after they are digested, their breakdown products are carried in the blood to the lungs where they can affect the breath.
-3. **Dry mouth:** the mouth is cleaned naturally by saliva. If the mouth is dry, mouth odor can build up.
-4. **Dental hygiene:** Brushing and flossing ensure the removal of small particles of food that can build up and slowly break down, producing odor. A film of bacteria called plaque builds up if brushing is not regular. This plaque can irritate the gums and cause swelling between the teeth and gums. Dentures that are not cleaned regularly or properly can also harbor bacteria that cause halitosis.
-5. **Crash diets:** Fasting and eating low-carbohydrate can produce bad mouth odor. This is because the body will be breaking down fats. This process produces a chemical product that has a strong aroma.
-6. **Drugs:** Some medications can reduce saliva and, therefore, increase mouth odor. Other drugs can produce odors as they break down and release chemicals in the breath. People who take vitamin supplements in large doses can be prone to bad mouth odor.
-7. **Mouth, nose, and throat infections:** Sometimes bacteria-covered stones can form on the tonsils at the back of the throat and produce odor. Also, infections or inflammation in the nose, throat, or sinuses can cause mouth odor.
-8. **Foreign body:** Bad odor can be caused by something in the nasal cavity, especially in children.
-9. **Diseases:** Some diseases such as cancers, liver failure, and other metabolic diseases can cause bad odor because of some chemicals that they produce. 
-6. **What is Toilet Infection?**
+*   Brushing to your teeth twice a day. 
+*   Remove residues from between the teeth.
+*   Change your toothbrush every three months.
+*   Use toothpaste that contains fluorine and antibacterial properties. 
+*   Go to the dentist for a check-up and cleaning twice in a year. These practices will help you to avoid tooth decay.  
+*   Brush the tongue: Bacteria, food, and dead cells usually build up on the tongue, especially in smokers or those that have a very dry mouth. Use a tongue scraper if necessary.
+*   Avoid dry mouth: Drink plenty of water. Avoid alcohol and tobacco because they dehydrate the mouth. Chewing gum or sucking a sweet, preferably sugar-free, can help increase the production of saliva. Or visit a doctor who may prescribe medication that stimulates the flow of saliva.
+*   Diet: Eat breakfast that includes rough foods can help clean the back of the tongue. Avoid onions, garlic, and spicy food. Sugary foods are also linked to bad breath. Reduce coffee and alcohol consumption.
+38. **Common Causes Of Mouth Odor**
+*   **Tobacco:** Tobacco products cause some types of mouth odor. Also, they increase the chances of gum disease which can also cause bad breath.
+*   **Food:** Food particles that remain stuck in the teeth can cause odors. Some foods such as onions and garlic can also cause bad breath. This is because after they are digested, their breakdown products are carried in the blood to the lungs where they can affect the breath.
+*   **Dry mouth:** the mouth is cleaned naturally by saliva. If the mouth is dry, mouth odor can build up.
+*   **Dental hygiene:** Brushing and flossing ensure the removal of small particles of food that can build up and slowly break down, producing odor. A film of bacteria called plaque builds up if brushing is not regular. This plaque can irritate the gums and cause swelling between the teeth and gums. Dentures that are not cleaned regularly or properly can also harbor bacteria that cause halitosis.
+*   **Crash diets:** Fasting and eating low-carbohydrate can produce bad mouth odor. This is because the body will be breaking down fats. This process produces a chemical product that has a strong aroma.
+*   **Drugs:** Some medications can reduce saliva and, therefore, increase mouth odor. Other drugs can produce odors as they break down and release chemicals in the breath. People who take vitamin supplements in large doses can be prone to bad mouth odor.
+*   **Mouth, nose, and throat infections:** Sometimes bacteria-covered stones can form on the tonsils at the back of the throat and produce odor. Also, infections or inflammation in the nose, throat, or sinuses can cause mouth odor.
+*   **Foreign body:** Bad odor can be caused by something in the nasal cavity, especially in children.
+*   **Diseases:** Some diseases such as cancers, liver failure, and other metabolic diseases can cause bad odor because of some chemicals that they produce. 
+39. **What is Toilet Infection?**
 
 The appropriate term for toilet disease is a vaginal infection. Symptoms of vaginal infections include swelling of the vagina, bad odor, itching, irritation, discharge of mucus (whitish or yellowish) and pain sometimes. 
 
@@ -411,51 +403,51 @@ There are different kinds of vaginal infections including Gonorrhea, Chlamydia, 
 
 
 
-7. **The Symptoms Of Toilet Infection**
+40. **The Symptoms Of Toilet Infection**
 
 **Bacterial Vaginosis (BV)**
 
 
 
-1. Abnormal vaginal discharge with a bad odor (it smells like fish) often after intercourse
-2. Discharge may be thin with gray or white color
-3. Itching around the vagina
-4. Burning during urination
-5. Some women may not have any symptoms
+*   Abnormal vaginal discharge with a bad odor (it smells like fish) often after intercourse
+*   Discharge may be thin with gray or white color
+*   Itching around the vagina
+*   Burning during urination
+*   Some women may not have any symptoms
 
 Note that you do not get **Bacterial Vaginosis** from bedsheets, toilet seats, and swimming pools. BV is common in the following conditions;
 
 
 
-1. Smoking
-2. Pregnancy
-3. Frequent douching
-4. Use of an Intrauterine device (IUD)
-5. Having more than one sexual partner or a new sexual partner
-6. Vaginal Yeast Infection
-7. Vaginal discharge is thick, whitish-gray (it looks like cottage cheese) in color
-8. Painful urination and painful intercourse
-9. Strong itching around the vagina
+*   Smoking
+*   Pregnancy
+*   Frequent douching
+*   Use of an Intrauterine device (IUD)
+*   Having more than one sexual partner or a new sexual partner
+*   Vaginal Yeast Infection
+*   Vaginal discharge is thick, whitish-gray (it looks like cottage cheese) in color
+*   Painful urination and painful intercourse
+*   Strong itching around the vagina
 
 Note that **Vaginal Yeast infection** is common in the following conditions.
 
 
 
-1. Antibiotics: Using antibiotics may destroy the protective bacteria in the vagina causing overgrowth of yeast.
-2. Birth control pills: This is capable of interfering with the hormone balance of the body thereby promoting the growth of fungi in the vagina
-3. Hormonal changes such as in pregnancy, ovulation, menopause: All of these things can create a good environment for the multiplication of germs within the vagina
-4. Medical Condition: Such as diabetes and weak immune system may increase the risk of yeast infection
+*   Antibiotics: Using antibiotics may destroy the protective bacteria in the vagina causing overgrowth of yeast.
+*   Birth control pills: This is capable of interfering with the hormone balance of the body thereby promoting the growth of fungi in the vagina
+*   Hormonal changes such as in pregnancy, ovulation, menopause: All of these things can create a good environment for the multiplication of germs within the vagina
+*   Medical Condition: Such as diabetes and weak immune system may increase the risk of yeast infection
 
 **Trichomoniasis**
 
 
 
-1. Foamy vaginal discharge with gray or yellowish green color
-2. Burning during urination
-3. Itching or irritation of the vagina
-4. Bad smell
-5. Discomfort during intercourse
-6. Symptoms occur within 4 to 20 days after the first contact because it is a sexually transmitted disease
+*   Foamy vaginal discharge with gray or yellowish green color
+*   Burning during urination
+*   Itching or irritation of the vagina
+*   Bad smell
+*   Discomfort during intercourse
+*   Symptoms occur within 4 to 20 days after the first contact because it is a sexually transmitted disease
 
 Note **Trichomoniasis **is a sexually transmitted disease that is common among women. 
 
@@ -463,21 +455,21 @@ Note **Trichomoniasis **is a sexually transmitted disease that is common among w
 
 
 
-1. Detergents
-2. Vaginal sprays
-3. Spermicide
-4. Pant Liners
-5. Perfumed soaps
-6. Fabric softeners
-7. Tampon left in the vagina
-8. **Home Remedy of Vaginal Infections**
+*   Detergents
+*   Vaginal sprays
+*   Spermicide
+*   Pant Liners
+*   Perfumed soaps
+*   Fabric softeners
+*   Tampon left in the vagina
+41. **Home Remedy of Vaginal Infections**
 
 **Bacterial Vaginosis (BV)** – The regular treatment of BV is antibiotics. Flagyl is also useful for treating it.   Home remedies for bacterial vaginosis include;
 
 
 
-1. Garlic: Peel off the skin and insert this into the vagina allowing it to remain overnight. This may be done once every day until the infection goes away.
-2. Apple cider vinegar: This is another effective natural remedy for vaginal infections. Mix a tablespoon of apple cider vinegar with two cups of water and add a fresh clove of garlic. Allow the solution to stand for some time so that the nutrient in the garlic can be absorbed and then use it for douching.
+*   Garlic: Peel off the skin and insert this into the vagina allowing it to remain overnight. This may be done once every day until the infection goes away.
+*   Apple cider vinegar: This is another effective natural remedy for vaginal infections. Mix a tablespoon of apple cider vinegar with two cups of water and add a fresh clove of garlic. Allow the solution to stand for some time so that the nutrient in the garlic can be absorbed and then use it for douching.
 
 **Vaginal Yeast Infection-** Vaginal creams are very useful for treating mild cases of vaginal yeast infection. Recurrent and severe cases can be treated with vaginal clotrimazole and oral fluconazole used according to prescription. Do not douche because it makes the disease spread into the cervix and womb. 
 
@@ -485,44 +477,44 @@ Avoid douching when you have a vaginal yeast infection as douching may promote t
 
 
 
-9. **Home Remedies For Yeast Infection **
-1. **Yogurt**: A common home remedy for yeast infections is to immerse a tampon in yogurt and insert it into the vagina. This may be done twice every day until the symptoms subside.
-2. **Garlic:** Peel off the skin and insert the garlic overnight. Use it every night until the infection goes away.  It is an effective home remedy
-3. **Tea Tree Oil:** Tea tree oil helps to ease the symptoms of itching and irritation caused by a yeast infection. Pour a few drops of the oil on a tampon and put it inside the vagina
-10. **Prevention Of Vaginal Infection (Toilet Disease)**
-1. Always keep yourself clean and dry
-2. Avoid using vaginal sprays or heavily perfumed soaps on the vagina.
-3. Be careful not to allow the transfer of germs from the anal area while wiping
-4. Avoid wearing clothes that withhold heat and moisture such as nylon underwear, tight jeans, and pantyhose not made from cotton.
-5. Using condoms may help prevent transmitting infections
-6. Eating yogurt with active cultures may help reduce vaginal yeast infections
-7. Don't use deodorant tampons or pads
-8. Remaining in a sweaty or dirty cloth can worsen the infection
-9. Try to get a complete gynecologic exam every year.
-11. **Cause Of Itching After Bath, Prevention And Remedy**
+42. **Home Remedies For Yeast Infection **
+*   **Yogurt**: A common home remedy for yeast infections is to immerse a tampon in yogurt and insert it into the vagina. This may be done twice every day until the symptoms subside.
+*   **Garlic:** Peel off the skin and insert the garlic overnight. Use it every night until the infection goes away.  It is an effective home remedy
+*   **Tea Tree Oil:** Tea tree oil helps to ease the symptoms of itching and irritation caused by a yeast infection. Pour a few drops of the oil on a tampon and put it inside the vagina
+43. **Prevention Of Vaginal Infection (Toilet Disease)**
+*   Always keep yourself clean and dry
+*   Avoid using vaginal sprays or heavily perfumed soaps on the vagina.
+*   Be careful not to allow the transfer of germs from the anal area while wiping
+*   Avoid wearing clothes that withhold heat and moisture such as nylon underwear, tight jeans, and pantyhose not made from cotton.
+*   Using condoms may help prevent transmitting infections
+*   Eating yogurt with active cultures may help reduce vaginal yeast infections
+*   Don't use deodorant tampons or pads
+*   Remaining in a sweaty or dirty cloth can worsen the infection
+*   Try to get a complete gynecologic exam every year.
+44. **Cause Of Itching After Bath, Prevention And Remedy**
 
 Itching is a way the body responds to skin surface irritation. It is a natural warning to remove what is irritating you before damage is done. The irritation can be from water, temperature, touch, and toiletries. 
 
 
 
-12. **Causes Of Itching After Bathing **
-1. **Water:** water can irritate if it remains for long on the body. Itching after bathing may be due to bathing for too long or not wiping the body dry completely  
-2. **Temperature:** Water that is used for bathing may irritate. When the water is cold, it may burn the skin, cause pain and lead to itching. The itching is more intense if there is a minor skin injury before. The hot water will make the feeling worse. The hot water can hurt the skin too much such that the skin starts itching. 
-3. **Toiletries:** regular toiletries such as toothpaste, soap, and shampoo can irritate the skin when it touches the skin. If you brush the teeth while in the shower it can cause the toothpaste to fall to other parts of the body. It will irritate the skin if it is not thoroughly removed. 
-4. **Scrubbing:** scrubbing the body vigorously with hard sponge cause injury on the skin and lead to itching. 
-5. **Hypersensitivity:** when a person's skin is hypersensitive, and the skin is scrubbed hard and there is heat. It causes itching. 
-6. **Infections-** there may be some microorganism in the water which may infect the skin during bathing. 
-13. **How To Prevent Skin Itching **
-1. Use mild soap and shampoo- use regular soap or baby soap- Avoid using antiseptic soap. Make sure that you rinse all the soap and shampoo that you use for bathing off your body. Rinse your body on time once you apply soap or shampoo. 
-2. Bath with lukewarm water for a short period- Avoid bathing for long and using boiling water to bathe. 
-3. Scrub the body gently when bathing- avoid scrubbing your body hard. All the dead cells on the body will fall on their own. 
-4. Dry the skin thoroughly after bathing- use a dry towel to wipe the body. Allow air to dry the body for a short period before wearing clothes. 
-5. Apply body cream on the dry skin after bathing. Make sure that the skin is dried thoroughly before applying a body cream. Always use non-scented body creams if your skin is sensitive.
-14. **How to Ease Skin Itching**
-1. Bath again for a short period still with normal water. Rub the body with your hand. Do not use a sponge or other rough object to scrub the skin. Dry the skin thoroughly after the bath.
-2. Air dry for longer. If you have an electric fan or air conditioning, then try to cool down before putting on clothes. This should be avoided in cold environments as the body can lose heat rapidly after a hot bath.
-3. Apply petroleum jelly (Vaseline) on the affected area. Do not use creams that have water until the itching stops.  
-15. **High Blood Pressure**
+45. **Causes Of Itching After Bathing **
+*   **Water:** water can irritate if it remains for long on the body. Itching after bathing may be due to bathing for too long or not wiping the body dry completely  
+*   **Temperature:** Water that is used for bathing may irritate. When the water is cold, it may burn the skin, cause pain and lead to itching. The itching is more intense if there is a minor skin injury before. The hot water will make the feeling worse. The hot water can hurt the skin too much such that the skin starts itching. 
+*   **Toiletries:** regular toiletries such as toothpaste, soap, and shampoo can irritate the skin when it touches the skin. If you brush the teeth while in the shower it can cause the toothpaste to fall to other parts of the body. It will irritate the skin if it is not thoroughly removed. 
+*   **Scrubbing:** scrubbing the body vigorously with hard sponge cause injury on the skin and lead to itching. 
+*   **Hypersensitivity:** when a person's skin is hypersensitive, and the skin is scrubbed hard and there is heat. It causes itching. 
+*   **Infections-** there may be some microorganism in the water which may infect the skin during bathing. 
+46. **How To Prevent Skin Itching **
+*   Use mild soap and shampoo- use regular soap or baby soap- Avoid using antiseptic soap. Make sure that you rinse all the soap and shampoo that you use for bathing off your body. Rinse your body on time once you apply soap or shampoo. 
+*   Bath with lukewarm water for a short period- Avoid bathing for long and using boiling water to bathe. 
+*   Scrub the body gently when bathing- avoid scrubbing your body hard. All the dead cells on the body will fall on their own. 
+*   Dry the skin thoroughly after bathing- use a dry towel to wipe the body. Allow air to dry the body for a short period before wearing clothes. 
+*   Apply body cream on the dry skin after bathing. Make sure that the skin is dried thoroughly before applying a body cream. Always use non-scented body creams if your skin is sensitive.
+47. **How to Ease Skin Itching**
+*   Bath again for a short period still with normal water. Rub the body with your hand. Do not use a sponge or other rough object to scrub the skin. Dry the skin thoroughly after the bath.
+*   Air dry for longer. If you have an electric fan or air conditioning, then try to cool down before putting on clothes. This should be avoided in cold environments as the body can lose heat rapidly after a hot bath.
+*   Apply petroleum jelly (Vaseline) on the affected area. Do not use creams that have water until the itching stops.  
+48. **High Blood Pressure**
 
 High blood pressure, or hypertension, is defined as blood pressure higher than 140/90 mm Hg. The condition is a serious concern for some pregnant women.
 
@@ -530,7 +522,7 @@ High blood pressure during pregnancy isn't always dangerous. But it can sometime
 
 
 
-16. **What Are The Causes Of Heart Attacks?**
+49. **What Are The Causes Of Heart Attacks?**
 
 A heart attack is when the flow of blood to the heart is blocked. The flow of blood to the heart can be blocked by an accumulation of fat, cholesterol and other materials. They become hard together and prevent blood flow to the heart. When blood is blocked in the heart, it causes damage, or it destroys part of the heart muscle.
 
@@ -538,15 +530,15 @@ The common cause of heart attack is;
 
 
 
-1. Smoking.
-2. High cholesterol level
-3. Diabetes.
-4. High blood pressure.
-5. Stress.
-6. Obesity.
-7. Inactive lifestyle.
-8. Eating too little fruits and vegetables.
-17. **What Is Birth Asphyxia?**
+*   Smoking.
+*   High cholesterol level
+*   Diabetes.
+*   High blood pressure.
+*   Stress.
+*   Obesity.
+*   Inactive lifestyle.
+*   Eating too little fruits and vegetables.
+50. **What Is Birth Asphyxia?**
 
 Asphyxia means lack of oxygen. Birth asphyxia happens when a baby's brain and other organs do not get enough oxygen before, during or right after birth. This can happen without anyone knowing. Without oxygen, cells cannot work correctly. Waste products (acids) build up in the cells and damage.
 
@@ -554,24 +546,24 @@ The level of harm from birth asphyxia depends on:
 
 
 
-1. How long the baby does not get enough oxygen
-2. How low the level of oxygen 
-3. How quickly the right treatment is given
-18. **Symptoms Of Birth Asphyxia**
+*   How long the baby does not get enough oxygen
+*   How low the level of oxygen 
+*   How quickly the right treatment is given
+51. **Symptoms Of Birth Asphyxia**
 
 Symptoms of asphyxia at the time of birth may include:
 
 
 
-1. Not breathing or very weak breathing
-2. Skin color that is blue, gray, or lighter than normal
-3. Low heart rate
-4. Poor muscle tone
-5. Weak reflexes
-6. Too much acid in the blood 
-7. Birth water fluid stained with first stool
-8. Seizures
-19. **Treatment of Birth Asphyxia**
+*   Not breathing or very weak breathing
+*   Skin color that is blue, gray, or lighter than normal
+*   Low heart rate
+*   Poor muscle tone
+*   Weak reflexes
+*   Too much acid in the blood 
+*   Birth water fluid stained with first stool
+*   Seizures
+52. **Treatment of Birth Asphyxia**
 
 If your baby has mild asphyxia at birth, they will get breathing support until they can breathe well enough on their own. We watch them closely for signs of problems.
 
@@ -579,12 +571,12 @@ Babies with more serious asphyxia may need:
 
 
 
-1. A breathing machine 
-2. Respiratory therapy
-3. Fluid
-4. Medicine to prevent seizures
-5. Using intravenous (IV) nutrition to give their intestine time to recover.
-20. **What Is HIV/AIDS?**
+*   A breathing machine 
+*   Respiratory therapy
+*   Fluid
+*   Medicine to prevent seizures
+*   Using intravenous (IV) nutrition to give their intestine time to recover.
+53. **What Is HIV/AIDS?**
 
 HIV means- Human Immunodeficiency Virus. It is a germ that targets the ability of the body to fight disease by making the body weak against infections. HIV weakens the body to the extent that the person can fall sick easily from common diseases that the body can fight.
 
@@ -598,7 +590,7 @@ The best way to prevent HIV is; Do not share a sharp object, Do not have sex, If
 
 
 
-21. **What Is Cancer? **
+54. **What Is Cancer? **
 
 Cancer is when the cells in the body start to grow abnormally, very fast and grow beyond their boundary. The cells begin to go to other parts of the body and other organs. Cancer is the general name of this disease, and it can affect any part of the body. Cancer be in various parts of the body including; lung, breast, skin, stomach, and prostate
 
@@ -606,7 +598,7 @@ Things that cause can cancer includes- asbestos, tobacco smoke, smoke from wood 
 
 
 
-22. **What Is Cholera?**
+55. **What Is Cholera?**
 
 Cholera is a serious diarrhea infection caused by eating or drinking food and water contaminated with the cholera germ. The symptoms of cholera are serious watery stooling and vomiting. The stooling starts about 12 hours to 5 days after the person eats or drink contaminated food or water. Cholera can kill a person within few hours if not treated urgently.
 
@@ -614,6 +606,6 @@ To prevent cholera, you should cover all food and water from the fly, wash your 
 
 
 
-23. **What Is Ebola?**
+56. **What Is Ebola?**
 
 Ebola is a disease caused by a virus. When a person contacts Ebola, the sign will start to show 2 to 21 days after. The first symptoms of Ebola are the sudden fever, tiredness, muscle pain, headache, and sore throat. The next signs are, vomiting, stooling, skin rash, the sign of kidney and liver problem. There may also both internal and external bleeding that is blood coming from the gum and in the stools. Ebola is spread when a person contacts with the blood, organs and other bodily fluids of infected animals such as monkeys, chimpanzees, antelope, gorillas, fruit bats, and porcupines found sick or dead or in the forest. Also, burial ceremonies that involve direct contact with the body of the dead person can also lead to the spread of Ebola.
