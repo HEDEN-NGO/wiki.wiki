@@ -12,7 +12,7 @@ Skin problems in a baby can be caused by germs, allergies, heat, and wet nappy. 
 
 
 1. **Heat rash-** heat rash is also called prickly heat. Heat rash is caused by sweat that does not evaporate but remains under the skin. It looks likes small, pointed bumps and sometimes red. It often appears on the buttocks and the back. It is common in countries that are hot and humid.  Heat rash is caused by excessive sweat in hot weather, high fever, dressing the baby in cloths that are too warm or thick., wearing clothes that do not allow evaporation to take place and using heavy cream and ointments that blocks sweat pores.
-2. **The nappy rash-** Nappy rash is common among babies, and it occurs more at age 9-12 months. The nappy rash looks red around the areas of the skin that are covered by diapers or nappy. Long contact with urine and stools causes it, the rubbing of fabric or sticky tapes, long use of diaper that is wet and infection from germs. 
+2. **The nappy rash- **Nappy rash is common among babies, and it occurs more at age 9-12 months. The nappy rash looks red around the areas of the skin that are covered by diapers or nappy. Long contact with urine and stools causes it, the rubbing of fabric or sticky tapes, long use of diaper that is wet and infection from germs. 
 3. **Cradle cap-** are pink or red patches on the scalp. Sometimes it affects the armpit and the neck and it any be covered with white flakes or yellow scales. It is caused by bacterial infection and abnormal production of oil in the oil glands and hair follicles.
 4. **Eczema-** are patches of red, itchy, rough and dry skin. It is found often on the check and legs of babies and children, sometimes adults have it. The real cause of Eczema is unknown some factors contribute to it. They are high temperature, viral infection, house dust mites, allergic reaction to detergents, soaps and creams.
 2. **Prevention And Treatment of Baby Skin Conditions**
@@ -39,11 +39,13 @@ Every day the body temperature goes up and down. It is usually lowest early in t
 
 
 
-5. **Causes Of Fever**
+5. **Causes Of Fever \
+**
 1. Virus- Viruses cause infections such as cold, upper respiratory tract infections and chickenpox.
 2. Bacteria- Bacteria cause infections as some ear and throat infections, meningitis, urinary tract infections, pneumonia, sore throat, and blood infections.
 3. Allergic Reactions- It may be due to reaction to drugs, vaccines, pollens, and other air pollutants. 
-6. **When To See Your Doctor About Fever And High Temperature In Children**
+6. **When To See Your Doctor About Fever And High Temperature In Children \
+**
 1. If the baby is less than three months old and it has a fever. Visit the doctor immediately because it is difficult to know if a serious illness is causing the fever. 
 2. If the child is between 3–12 months and it has a fever. Go to the doctor immediately you notice the fever because there may be a serious illness causing the fever. 
 3. If the child is older than 12 months go to the doctor if you notice fever and the following signs see:
