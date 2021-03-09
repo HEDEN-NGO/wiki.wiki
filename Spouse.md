@@ -1,5 +1,10 @@
 <!-- Output copied to clipboard! -->
 
+
+**Spouse**
+
+
+
 1. **What Causes Lack Of Ejaculation?**
 
 Lack of ejaculation is caused by sperm entering into the bladder instead of out of the tip of the penis. Lack of ejaculation can be caused by diabetes, injury in the spine, diabetes, surgery of the prostate, urethra, and bladder.
